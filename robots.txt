@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /user/
+Disallow: /includes/
+Disallow: /api/
+Disallow: /temp/
+
+Sitemap: https://www.gobizmart.com/sitemap.xml
