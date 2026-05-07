@@ -15,6 +15,19 @@
 
         gtag('config', 'G-DV9VGR0QJR', { 'animate_speed': true });
     </script>
+    
+    <!-- PWA Support -->
+    <link rel="manifest" href="<?php echo APP_URL; ?>/manifest.json">
+    <meta name="theme-color" content="#4361ee">
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('<?php echo APP_URL; ?>/sw.js')
+                    .then(reg => console.log('SW Registered'))
+                    .catch(err => console.log('SW Error', err));
+            });
+        }
+    </script>
     <?php
     $favicon = getSetting('site_favicon', $pdo);
     if ($favicon): ?>

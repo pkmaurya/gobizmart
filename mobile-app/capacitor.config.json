@@ -1,0 +1,10 @@
+{
+  "appId": "com.gobizmart.app",
+  "appName": "GoBizMart",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://www.gobizmart.com/",
+    "cleartext": true
+  }
+}
